@@ -98,7 +98,7 @@ export const tours: Tour[] = [
     {
     key: "tour4",
     tag: "Walking Tour · Daytime",
-    title: "Retro Royal Tour",
+    title: "Retro Royale Irish Artisan Crafts Shopping Tour",
     shortDescription: "Coming soon.",
     description: "Details coming soon.",
     duration: "3-4 hours",
