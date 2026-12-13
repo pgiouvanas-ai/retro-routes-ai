@@ -103,7 +103,12 @@ export const tours: Tour[] = [
     description: "Retro Royale takes everything you love about The Retro Routes Experience and adds a carefully curated selection of Dublin's independent Irish craft and artisan businesses.Discover beautifully made jewelry, ceramics, design, fashion and other Irish-made treasures while meeting the people and stories behind the work.It's a more intimate, elevated way to experience Dublin's creative side — with time to browse, discover and find something genuinely special to take home.And, as with every Retro Routes experience, we finish with a relaxed cheese and wine reception.",
     duration: "3-4 hours",
     price: "From €100 per adult",
-    includes: [],
+    includes: [
+      "Coffee and/or Tea",
+      "Alcoholic Beverages",
+      "Lunch",
+      "Snacks",
+    ],
     meetingPoint: "Meet us beneath the iconic clock at Independent House, once the heartbeat of Irish news, now the perfect spot to start our Retro Routes Experience.",
     whatToBring: ["Comfortable shoes", "Camera", "Water"],
     freeCancellation: "Free cancellation up to 24 hours in advance for a full refund.",
