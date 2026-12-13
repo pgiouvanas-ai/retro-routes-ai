@@ -124,7 +124,7 @@ export const tours: Tour[] = [
     tag: "Walking Tour · Daytime",
     title: "Birthday Encore Experience",
     shortDescription: "Drink, eat, sing and shop!",
-    description: "Details coming soon.",
+    description: "Celebrate your birthday in Dublin with an experience that's anything but ordinary!The Birthday Encore is a private four-hour experience combining vintage shopping, Irish hospitality, food and karaoke.Meet beneath The Spire before enjoying an award-winning Irish coffee experience at Vice Coffee.*Minimum booking of 4 people*Explore five handpicked vintage boutiques and enjoy exclusive shopping discounts.Next, choose your preferred drinks stop: a traditional Irish pub, wine bar, cocktail bar or gin tasting. Tell us what you fancy and we'll arrange it!Enjoy a half-portion meal at the legendary Old Storehouse in Temple Bar before finishing at Wigwam in your own private karaoke room. Food and drinks can be ordered directly to your room.Perfect for milestone birthdays, surprise celebrations and unforgettable days with friends.**You choose the vibe. We'll take care of the experience!**",
     duration: "4-5 hours",
     price: "From €185 per adult",
     includes: [],
