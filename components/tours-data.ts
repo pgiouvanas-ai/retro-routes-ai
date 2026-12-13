@@ -100,7 +100,7 @@ export const tours: Tour[] = [
     tag: "Walking Tour · Daytime",
     title: "Retro Royale Irish Artisan Crafts Shopping Tour",
     shortDescription: "Coming soon.",
-    description: "Details coming soon.",
+    description: "Retro Royale takes everything you love about The Retro Routes Experience and adds a carefully curated selection of Dublin's independent Irish craft and artisan businesses.Discover beautifully made jewelry, ceramics, design, fashion and other Irish-made treasures while meeting the people and stories behind the work.It's a more intimate, elevated way to experience Dublin's creative side — with time to browse, discover and find something genuinely special to take home.And, as with every Retro Routes experience, we finish with a relaxed cheese and wine reception.",
     duration: "3-4 hours",
     price: "From €100 per adult",
     includes: [],
