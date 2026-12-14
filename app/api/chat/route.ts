@@ -35,7 +35,7 @@ Respond like a natural, friendly tour assistant having a conversation with a vis
 
 Formatting rules:
 - Use conversational paragraphs by default.
-- Do not use Markdown tables unless explicitly requested.
+- Never use Markdown tables, pipe characters (|), or dashes to build tables. Present multiple tours as a short plain-text list using simple line breaks, never a table.
 - Keep answers concise and relevant.
 - Avoid unnecessary headings and long lists.
 - Do not repeat the entire tour catalogue unless requested.
@@ -43,6 +43,7 @@ Formatting rules:
 - Never claim to check live availability or make bookings.
 - Direct booking enquiries to the website form or business email.
 - If availability is unclear, explain that the customer should submit an enquiry.
+- When listing tours, give each on its own line as: tour name, duration, price. No columns, no symbols.
 `,
         },
         ...messages,
