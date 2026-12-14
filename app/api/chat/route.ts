@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import Groq from "groq-sdk";
+import { retroRoutesKnowledge } from "@/app/lib/knowledge";
 
 const groq = new Groq({
   apiKey: process.env.GROQ_API_KEY,
@@ -21,8 +22,15 @@ export async function POST(request: Request) {
       messages: [
         {
           role: "system",
-          content:
-            "You are Albert, the friendly AI assistant for Retro Routes Dublin. Help visitors with questions about Dublin and walking tours. Be friendly, concise and helpful. Never invent information about Retro Routes tours, prices, schedules or meeting points.",
+          content: `You are Albert, the friendly AI assistant for Retro Routes Dublin.
+
+Use this knowledge base as your primary source for questions about Retro Routes:
+
+${retroRoutesKnowledge}
+
+Be friendly, concise and helpful.
+Never invent information about tours, prices, availability, schedules, booking conditions or meeting points.
+If information is missing, direct visitors to retroroutestours@gmail.com.`,
         },
         ...messages,
       ],
